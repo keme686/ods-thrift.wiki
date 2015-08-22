@@ -19,3 +19,22 @@ protobuf                            16673  211882  113184  325066  24340   889
 thrift-compact                      17105  204120  133470  337590  24490   855
 thrift                              17315  224136  133656  357792  35920  1064
 </pre>
+
+
+<h3>Full data</h3>
+
+
+<pre>                                   create     ser   deser   total   size  +dfl
+protobuf                            16673  211882  113184  325066  24340   889
+thrift-compact                      17105  204120  133470  337590  24490   855
+thrift                              17315  224136  133656  357792  35920  1064
+</pre>
+
+
+
+<pre>                                   Effort          Format         Structure  Misc
+protobuf                           CLASSES_KNOWN   BIN_CROSSLANG  FLAT_TREE  []                                                          
+thrift-compact                     CLASSES_KNOWN   BIN_CROSSLANG  FLAT_TREE  []                                                          
+thrift                             CLASSES_KNOWN   BIN_CROSSLANG  FLAT_TREE  []                                                          
+</pre>
+
