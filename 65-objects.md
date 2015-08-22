@@ -4,19 +4,6 @@ JVM:Oracle Corporation 1.8.0_25
 CPU:Intel64 Family 6 Model 69 Stepping 1, GenuineIntel os-arch:AMD64
 Cores (incl HT):4
 
-<h3>Disclaimer</h3>
-
-This test focusses on en/decoding of a cyclefree data structure, but the featureset of the libraries compared differs a lot:
-<ul><li>some serializers support cycle detection/object sharing others just write non-cyclic tree structures</li>
-<li>some include full metadata in serialized output, some don't</li>
-<li>some are cross platform, some are language specific</li>
-<li>some are text based, some are binary,</li>
-<li>some support versioning forward/backward, both, some don't</li></ul>
-
-(See "ToolBehavior":wiki/ToolBehavior)
-Other test data will yield different results (e.g. adding a non ascii char to every string :-) ). However the results give a raw estimation of library performance.
-
-
 <h3>Serializers (no shared refs)</h3>
 Benchmarks serializers
 <ul><li>Only cycle free tree structures. An object referenced twice will be serialized twice.</li>
