@@ -1,5 +1,15 @@
 After running the jvm-serialization benchmark on different data size, we find the following results:
 
+<h3>File sizes (bytes)</h3>
+The data file to be serialized is a <i>Media</i> object with 200 images as shown [here.](https://github.com/keme686/ods-thrift/wiki)
+<table><tr>				
+<th>File size(bytes)</th><th>53884</th><th>134722</th><th>269452</th><th>538912</th><th>808372</th><th>1077832</th><th>1347292</th><th>2694592</th>
+</tr>
+<tr>
+<td>Media object</td><td>2</td><td> 5</td><td> 10</td><td> 20</td><td> 30</td><td> 40</td><td> 50</td><td> 100</td>
+</tr>
+</table>
+
 <h3>Serialization time(ns)</h3>
 <table><tr>				
 <th>File size(bytes)</th><th>53884</th><th>134722</th><th>269452</th><th>538912</th><th>808372</th><th>1077832</th><th>1347292</th><th>2694592</th>
