@@ -51,3 +51,35 @@ After running the jvm-serialization benchmark on different data size, we find th
 </table>
 
 ![Total time (ns)](https://github.com/keme686/ods-thrift/blob/master/Analysis/Total%20time.png)
+
+<h3>Size on wire (bytes)</h3>
+<table><tr>				
+<th>File size(bytes)</th><th>53884</th><th>134722</th><th>269452</th><th>538912</th><th>808372</th><th>1077832</th><th>1347292</th><th>2694592</th>
+</tr>
+<tr>
+<td>Protobuf</td><td>21586</td><td>53965</td><td>107930</td><td>215860</td><td>323790</td><td>431720</td><td>539650</td><td>1079300</td>
+</tr>
+<tr>
+<td>Thrift-Compact</td><td>21196</td><td>52990</td><td>105980</td><td>211960</td><td>317940</td><td>423920</td><td>529900</td><td>1059800</td>
+</tr>
+<tr>
+<td>Thrift-Binary</td><td>28878</td><td>72195</td><td>144390</td><td>288780</td><td>433170</td><td>577560</td><td>721950</td><td>1443900</td>
+</tr>
+</table>
+![Size on wire (bytes)](https://github.com/keme686/ods-thrift/blob/master/Analysis/data%20size%20on%20wire.png)
+
+<h3>Deflate compression size (bytes)</h3>
+<table><tr>				
+<th>File size(bytes)</th><th>53884</th><th>134722</th><th>269452</th><th>538912</th><th>808372</th><th>1077832</th><th>1347292</th><th>2694592</th>
+</tr>
+<tr>
+<td>Protobuf</td><td>362</td><td>591</td><td>952</td><td>1662</td><td>2364</td><td>3069</td><td>3769</td><td>7266</td>
+</tr>
+<tr>
+<td>Thrift-Compact</td><td>347</td><td>553</td><td>874</td><td>1511</td><td>2148</td><td>2778</td><td>3410</td><td>6541</td>
+</tr>
+<tr>
+<td>Thrift-Binary</td><td>433</td><td>711</td><td>1151</td><td>2015</td><td>2876</td><td>3736</td><td>4596</td><td>8888</td>
+</tr>
+</table>
+![DEFLATE compression size (bytes)](https://github.com/keme686/ods-thrift/blob/master/Analysis/Compressed%20size.png)
