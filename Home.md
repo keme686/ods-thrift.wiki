@@ -1,6 +1,7 @@
 Welcome to the ods-thrift wiki!
 <h3>Object/Data to transfer</h3>
 One object contains the following information: 
+_One media object with 200 images_
 <pre>
 {
 	Media = {
