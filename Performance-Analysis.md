@@ -34,3 +34,20 @@ After running the jvm-serialization benchmark on different data size, we find th
 </table>
 
 ![Deserialization time (ns)](https://github.com/keme686/ods-thrift/blob/master/Analysis/Deser%20time.png)
+
+<h3>Total time(ns)- Serialization + Deserialization time </h3>
+<table><tr>				
+<th>File size(bytes)</th><th>53884</th><th>134722</th><th>269452</th><th>538912</th><th>808372</th><th>1077832</th><th>1347292</th><th>2694592</th>
+</tr>
+<tr>
+<td>Protobuf</td><td>191996</td><td>564302</td><td>1111934</td><td>2186593</td><td>4188594</td><td>6009526</td><td>7517425</td><td>12639832</td>
+</tr>
+<tr>
+<td>Thrift-Compact</td><td>259115</td><td>890476</td><td>1786787</td><td>4957112</td><td>6813956</td><td>7760465</td><td>11665710</td><td>62037563</td>
+</tr>
+<tr>
+<td>Thrift-Binary</td><td>299643</td><td>722733</td><td>1861850</td><td>2486451</td><td>3724354</td><td>7566439</td><td>8931655</td><td>30468935</td>
+</tr>
+</table>
+
+![Total time (ns)](https://github.com/keme686/ods-thrift/blob/master/Analysis/Total%20time.png)
